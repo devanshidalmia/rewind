@@ -1,38 +1,36 @@
 # ✨ Rewind
 ### Don't just save things. Rediscover them.
 
-Have you ever saved something for later, only to completely forget about it?
+I don't know about you, but I save a lot of things with the intention of coming back to them later. Articles, book recommendations, places I want to visit, random ideas, and things I find interesting.
 
-An interesting article, a book recommendation, a place you wanted to visit, or a random thought that crossed your mind.
+The problem? I forget about most of them.
 
-**Rewind** is a personal digital archive designed to bring those little things back into your life.
+That's where **Rewind** comes in.
 
-Instead of letting your saved ideas, discoveries, and meaningful moments get lost across different apps, Rewind brings them together in one place — making it easier to capture, organize, revisit, and rediscover them.
+Rewind is a little space to keep all those things together. You can save ideas, thoughts, recommendations, and moments, organize them, and come back to them whenever you want.
 
-## 💭 The Idea Behind Rewind
+One of the main ideas behind Rewind is **rediscovery** — bringing older saved memories back instead of letting them sit forgotten in an archive.
 
-We are constantly collecting little pieces of information throughout our day. But saving something doesn't necessarily mean we'll remember to revisit it.
+### What can you do with Rewind?
 
-Rewind explores a simple idea:
+- Save things you find interesting or want to remember.
+- Organize your entries into different categories.
+- Browse your saved memories in one place.
+- Rediscover things you've saved in the past.
 
-**What if the things we save could find their way back to us?**
+### Why I built it
 
-## ✨ What You Can Do With Rewind
+I wanted to explore an idea that felt familiar to me. We have so many ways to save things, but not many reasons to go back and look at them.
 
-- **Capture:** Save thoughts, ideas, recommendations, discoveries, and moments.
-- **Organize:** Keep your saved memories together through categories and tags.
-- **Rediscover:** Revisit older entries and reconnect with things you once found interesting.
-- **Explore:** Browse your personal archive and see what you've collected over time.
+I thought it would be interesting to build something that focuses not just on remembering things, but on finding them again.
 
-## 🌱 The Vision
+### A little about the project
 
-Rewind is more than a place to store things. It's about creating a space where forgotten ideas can become interesting again, old discoveries can inspire new ones, and little moments don't simply disappear into a collection of saved items.
+Rewind started as an idea during **Prompt to Prototype: Build Your Idea with Google AI**, hosted by **GDG Hamilton**.
 
-## 🚀 The Beginning
+I built its prototype using **Google AI Studio's Build mode** during the two-hour event. It was a fun opportunity to experiment, bring an idea to life, and see where a few prompts and some iteration could take me.
 
-Created during **Prompt to Prototype: Build Your Idea with Google AI**, hosted by **GDG Hamilton · Canada**.
-
-Built using **Google AI Studio – Build mode** as part of a two-hour prototyping challenge.
+And this is just the beginning!
 
 ---
 
